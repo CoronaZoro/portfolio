@@ -33,7 +33,7 @@ export default async function Home() {
       <main>
         <Hero tagline={profile.tagline} />
         <BentoGrid projects={projects} />
-        <AboutSection availableFrom={profile.available_from} />
+        <AboutSection />
       </main>
       <ContactSection profile={profile} />
     </>

@@ -28,7 +28,7 @@ const TABS = [
     id: 'human',
     label: 'Human',
     content:
-      "Third-year student based in Bangkok. I spend too much time coming up with ideas, obsess over small details, and I'm currently hunting for an internship starting August 2026.",
+      "Third-year student based in Bangkok. I spend too much time coming up with ideas, obsess over small details, and I'm looking for full-time product design roles from January 2027.",
   },
 ]
 
@@ -55,7 +55,7 @@ function Counter({ value, suffix, delay = 0 }) {
 
 // ── Main component ────────────────────────────────────────────────────────
 
-export default function AboutSection({ availableFrom }) {
+export default function AboutSection() {
   const [activeTab, setActiveTab] = useState('designer')
 
   return (
@@ -163,9 +163,10 @@ export default function AboutSection({ availableFrom }) {
             </h3>
             <div className="flex flex-col gap-4">
               {[
-                { text: 'Based in Bangkok, Thailand',       pulse: false },
+                { text: 'Based in Bangkok',                 pulse: false },
+                { text: 'UX/UI designer intern at a Bangkok creative agency, finishing Dec 2026', pulse: false },
                 { text: 'Graduating 2027',                  pulse: false },
-                { text: `Open to internships from ${availableFrom || 'Aug 2026'}`, pulse: true  },
+                { text: 'Open to full-time product design & design engineering roles', pulse: true  },
                 { text: 'Building Pinned',                  pulse: false },
               ].map(({ text, pulse }) => (
                 <div key={text} className="flex items-center gap-3">
