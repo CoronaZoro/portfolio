@@ -58,7 +58,7 @@ async function migrate() {
         'https://github.com/CoronaZoro',
         'https://www.figma.com/@saiywetphoneaun',
         'https://drive.google.com/file/d/1OWxUnSVfwJn90_0oTy-BFM9wTw_Dr0zV/preview',
-        'August 2026'
+        'January 2027'
       )
     `
     console.log('✓ profile seeded with default values')

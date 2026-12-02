@@ -19,10 +19,10 @@ export default function Hero({ tagline }) {
       {/* Headline — two lines staggered */}
       <h1 className="font-heading text-display font-normal text-ink max-w-5xl">
         <motion.span {...fadeUp(0.1)} style={{ display: 'block' }}>
-          Aspiring to make
+          I design and build functional products,
         </motion.span>
         <motion.span {...fadeUp(0.28)} style={{ display: 'block' }}>
-          functional designs a little more{' '}
+          then make them a little more{' '}
           <TypedText text="fun." delay={1400} speed={130} />
         </motion.span>
       </h1>

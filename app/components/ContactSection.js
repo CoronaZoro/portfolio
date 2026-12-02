@@ -80,7 +80,7 @@ export default function ContactSection({ profile = {} }) {
   // Build contact values from profile prop, falling back to defaults
   const emailHref    = profile.email        ? `mailto:${profile.email}` : 'mailto:phonerandy7@gmail.com'
   const emailDisplay = profile.email        ?? 'phonerandy7@gmail.com'
-  const availableFrom = profile.available_from ?? 'Aug 2026'
+  const availableFrom = profile.available_from ?? 'January 2027'
 
   const SOCIAL = [
     {
